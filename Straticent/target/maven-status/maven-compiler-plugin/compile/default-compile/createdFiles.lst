@@ -1,0 +1,12 @@
+com\straticent\utils\NavigationHelper.class
+com\straticent\pages\AdminPage.class
+com\straticent\pages\ChartOfAccountsPage.class
+com\straticent\pages\DimensionsPage.class
+com\straticent\pages\ModelsPage.class
+com\straticent\pages\MetricsPage.class
+com\straticent\pages\LoginPage.class
+com\straticent\pages\CompanyOnBoardingPage.class
+com\straticent\pages\BasePage.class
+com\straticent\pages\BookADemoPage.class
+com\straticent\pages\DataSourcePage.class
+com\straticent\utils\ConfigReader.class

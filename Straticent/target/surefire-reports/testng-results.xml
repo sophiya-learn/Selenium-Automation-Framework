@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="10" passed="9" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-12T11:26:44 IST" name="Surefire suite" finished-at="2026-02-12T11:33:06 IST" duration-ms="382113">
+    <groups>
+    </groups>
+    <test started-at="2026-02-12T11:26:44 IST" name="Surefire test" finished-at="2026-02-12T11:33:06 IST" duration-ms="382113">
+      <class name="com.straticent.tests.LoginTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.straticent.tests.LoginTest@78e117e3]" started-at="2026-02-12T11:31:51 IST" name="setup" finished-at="2026-02-12T11:31:54 IST" duration-ms="2620" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyLoginPageLoads()[pri:0, instance:com.straticent.tests.LoginTest@78e117e3]" started-at="2026-02-12T11:31:54 IST" name="verifyLoginPageLoads" finished-at="2026-02-12T11:31:55 IST" duration-ms="613" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginPageLoads -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.straticent.tests.LoginTest@78e117e3]" started-at="2026-02-12T11:31:55 IST" name="tearDown" finished-at="2026-02-12T11:31:55 IST" duration-ms="887" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.straticent.tests.LoginTest@78e117e3]" started-at="2026-02-12T11:31:55 IST" name="setup" finished-at="2026-02-12T11:31:58 IST" duration-ms="2871" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyLoginWithValidCredentials()[pri:0, instance:com.straticent.tests.LoginTest@78e117e3]" started-at="2026-02-12T11:31:58 IST" name="verifyLoginWithValidCredentials" finished-at="2026-02-12T11:32:11 IST" depends-on-methods="com.straticent.tests.LoginTest.verifyLoginPageLoads" duration-ms="12209" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Login with valid credentials failed expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Login with valid credentials failed expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at com.straticent.tests.LoginTest.verifyLoginWithValidCredentials(LoginTest.java:20)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+at org.testng.TestRunner.privateRun(TestRunner.java:848)
+at org.testng.TestRunner.run(TestRunner.java:621)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
+at org.testng.TestNG.runSuites(TestNG.java:1114)
+at org.testng.TestNG.run(TestNG.java:1082)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginWithValidCredentials -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.straticent.tests.LoginTest@78e117e3]" started-at="2026-02-12T11:32:11 IST" name="tearDown" finished-at="2026-02-12T11:32:13 IST" duration-ms="2938" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.straticent.tests.LoginTest -->
+      <class name="com.straticent.tests.AdminTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.straticent.tests.AdminTest@47542153]" started-at="2026-02-12T11:26:44 IST" name="setup" finished-at="2026-02-12T11:26:49 IST" duration-ms="4421" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyAdminModule()[pri:0, instance:com.straticent.tests.AdminTest@47542153]" started-at="2026-02-12T11:26:49 IST" name="verifyAdminModule" finished-at="2026-02-12T11:28:22 IST" duration-ms="93514" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAdminModule -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.straticent.tests.AdminTest@47542153]" started-at="2026-02-12T11:28:22 IST" name="tearDown" finished-at="2026-02-12T11:28:23 IST" duration-ms="754" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.straticent.tests.AdminTest -->
+      <class name="com.straticent.tests.MetricsTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.straticent.tests.MetricsTest@2ea227af]" started-at="2026-02-12T11:32:14 IST" name="setup" finished-at="2026-02-12T11:32:16 IST" duration-ms="2388" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyMetricsModule()[pri:0, instance:com.straticent.tests.MetricsTest@2ea227af]" started-at="2026-02-12T11:32:16 IST" name="verifyMetricsModule" finished-at="2026-02-12T11:32:38 IST" duration-ms="22283" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyMetricsModule -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.straticent.tests.MetricsTest@2ea227af]" started-at="2026-02-12T11:32:38 IST" name="tearDown" finished-at="2026-02-12T11:32:39 IST" duration-ms="1079" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.straticent.tests.MetricsTest -->
+      <class name="com.straticent.tests.DataSourceTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.straticent.tests.DataSourceTest@4b14c583]" started-at="2026-02-12T11:30:58 IST" name="setup" finished-at="2026-02-12T11:31:01 IST" duration-ms="3012" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyDataSourceModule()[pri:0, instance:com.straticent.tests.DataSourceTest@4b14c583]" started-at="2026-02-12T11:31:01 IST" name="verifyDataSourceModule" finished-at="2026-02-12T11:31:24 IST" duration-ms="22855" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyDataSourceModule -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.straticent.tests.DataSourceTest@4b14c583]" started-at="2026-02-12T11:31:24 IST" name="tearDown" finished-at="2026-02-12T11:31:25 IST" duration-ms="1264" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.straticent.tests.DataSourceTest -->
+      <class name="com.straticent.tests.BookADemoTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.straticent.tests.BookADemoTest@5cee5251]" started-at="2026-02-12T11:28:23 IST" name="setup" finished-at="2026-02-12T11:28:26 IST" duration-ms="2495" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyBookADemoModule()[pri:0, instance:com.straticent.tests.BookADemoTest@5cee5251]" started-at="2026-02-12T11:28:26 IST" name="verifyBookADemoModule" finished-at="2026-02-12T11:28:49 IST" duration-ms="23112" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyBookADemoModule -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.straticent.tests.BookADemoTest@5cee5251]" started-at="2026-02-12T11:28:49 IST" name="tearDown" finished-at="2026-02-12T11:28:53 IST" duration-ms="3953" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.straticent.tests.BookADemoTest -->
+      <class name="com.straticent.tests.ModelsTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.straticent.tests.ModelsTest@4386f16]" started-at="2026-02-12T11:32:39 IST" name="setup" finished-at="2026-02-12T11:32:42 IST" duration-ms="2560" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyModelsModule()[pri:0, instance:com.straticent.tests.ModelsTest@4386f16]" started-at="2026-02-12T11:32:42 IST" name="verifyModelsModule" finished-at="2026-02-12T11:33:05 IST" duration-ms="23472" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyModelsModule -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.straticent.tests.ModelsTest@4386f16]" started-at="2026-02-12T11:33:05 IST" name="tearDown" finished-at="2026-02-12T11:33:06 IST" duration-ms="1205" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.straticent.tests.ModelsTest -->
+      <class name="com.straticent.tests.DimensionsTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.straticent.tests.DimensionsTest@65466a6a]" started-at="2026-02-12T11:31:25 IST" name="setup" finished-at="2026-02-12T11:31:27 IST" duration-ms="2427" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyDimensionsModule()[pri:0, instance:com.straticent.tests.DimensionsTest@65466a6a]" started-at="2026-02-12T11:31:27 IST" name="verifyDimensionsModule" finished-at="2026-02-12T11:31:50 IST" duration-ms="22883" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyDimensionsModule -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.straticent.tests.DimensionsTest@65466a6a]" started-at="2026-02-12T11:31:50 IST" name="tearDown" finished-at="2026-02-12T11:31:51 IST" duration-ms="1142" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.straticent.tests.DimensionsTest -->
+      <class name="com.straticent.tests.ChartOfAccountsTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.straticent.tests.ChartOfAccountsTest@433d61fb]" started-at="2026-02-12T11:28:53 IST" name="setup" finished-at="2026-02-12T11:28:56 IST" duration-ms="3118" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyChartOfAccountsModule()[pri:0, instance:com.straticent.tests.ChartOfAccountsTest@433d61fb]" started-at="2026-02-12T11:28:56 IST" name="verifyChartOfAccountsModule" finished-at="2026-02-12T11:30:29 IST" duration-ms="93577" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyChartOfAccountsModule -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.straticent.tests.ChartOfAccountsTest@433d61fb]" started-at="2026-02-12T11:30:29 IST" name="tearDown" finished-at="2026-02-12T11:30:31 IST" duration-ms="1296" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.straticent.tests.ChartOfAccountsTest -->
+      <class name="com.straticent.tests.CompanyOnBoardingTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.straticent.tests.CompanyOnBoardingTest@5c909414]" started-at="2026-02-12T11:30:31 IST" name="setup" finished-at="2026-02-12T11:30:34 IST" duration-ms="2821" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyCompanyOnBoardingModule()[pri:0, instance:com.straticent.tests.CompanyOnBoardingTest@5c909414]" started-at="2026-02-12T11:30:34 IST" name="verifyCompanyOnBoardingModule" finished-at="2026-02-12T11:30:57 IST" duration-ms="23046" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCompanyOnBoardingModule -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.straticent.tests.CompanyOnBoardingTest@5c909414]" started-at="2026-02-12T11:30:57 IST" name="tearDown" finished-at="2026-02-12T11:30:58 IST" duration-ms="1175" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.straticent.tests.CompanyOnBoardingTest -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>

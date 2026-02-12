@@ -1,0 +1,10 @@
+com\straticent\tests\BookADemoTest.class
+com\straticent\tests\DimensionsTest.class
+com\straticent\utils\BaseTest.class
+com\straticent\tests\DataSourceTest.class
+com\straticent\tests\AdminTest.class
+com\straticent\tests\ChartOfAccountsTest.class
+com\straticent\tests\CompanyOnBoardingTest.class
+com\straticent\tests\MetricsTest.class
+com\straticent\tests\LoginTest.class
+com\straticent\tests\ModelsTest.class
